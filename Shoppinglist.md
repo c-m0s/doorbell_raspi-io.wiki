@@ -1,0 +1,2 @@
+* - [PC817 Optokoppler ein Kanal NPN DIP4 5 Stück (0111)](https://www.amazon.de/gp/product/B01EFLD0KQ/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1)
+* - [High Speed Diode 1N4148 100V 200mA Universaldiode ](https://www.amazon.de/gp/product/B00IJEKX7E/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1)
